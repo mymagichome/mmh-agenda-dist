@@ -6,7 +6,7 @@ Integração da **My Magic Home** para Home Assistant: a agenda da família. Com
 pessoa e da casa, com aviso no celular e na Alexa na hora certa, bom-dia com o resumo do dia,
 pausa automática nas férias escolares e nos feriados.
 
-> **Beta.** Instale pelo HACS com "Mostrar versões beta" ligado no repositório.
+> **Beta**, em piloto com clientes My Magic Home.
 
 Instalação pelo HACS (repositório personalizado, tipo **Integração**).
 
